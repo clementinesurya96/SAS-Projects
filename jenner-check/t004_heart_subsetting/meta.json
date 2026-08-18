@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_heart_subsetting",
+  "source_file": "Practice 4/Practice 4.sas",
+  "source_blob_sha": "20faffcf6f447cfff49119b7ed74341d0f2906a9",
+  "source_commit": "f2857949da6b98a2adccde24fb01010990f2af37",
+  "notes": "Task 1 only: three-stage DATA step subsetting chain (heart1 -> heart2 -> heart3) with KEEP and WHERE on sashelp.heart. Author's S40840 libname redirected to WORK via autoexec; script logic unmodified."
+}

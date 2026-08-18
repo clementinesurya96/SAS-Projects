@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_heart_bmi",
+  "source_file": "Practice 2/Practice 2.sas",
+  "source_blob_sha": "229920fe40229b7f8e5dde5f2f7e3f22b5e3c919",
+  "source_commit": "f2857949da6b98a2adccde24fb01010990f2af37",
+  "notes": "DATA step chain computing BMI (imperial then metric) on sashelp.heart, comparing the two formulas and bucketing age. Author's S40840 libname (their student id) redirected to WORK via autoexec; script logic unmodified."
+}

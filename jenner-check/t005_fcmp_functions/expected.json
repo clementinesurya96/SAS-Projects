@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T14:18:59.826063Z",
+  "_captured_run_id": "r_00260e147ef848a48fddfe6e506a95b5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Function firstletter stored to s40840.functions.myfunctions.",
+    "NOTE: Function namelength stored to s40840.functions.myfunctions.",
+    "NOTE: Function nbrmisses stored to s40840.functions.myfunctions.",
+    "NOTE: Wrote s40840.baseball (71 rows, 25 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

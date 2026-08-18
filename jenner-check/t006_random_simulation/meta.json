@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_random_simulation",
+  "source_file": "Practice 5/Practice 5.sas",
+  "source_blob_sha": "1a678eff444d1cc0e83c05f0d3376d2714604618",
+  "source_commit": "f2857949da6b98a2adccde24fb01010990f2af37",
+  "notes": "Task 1 only: DATA step simulating 50 draws each from uniform/exponential/binomial/poisson via CALL STREAMINIT + RAND(). Fixed seed (1234) confirmed reproducible across two live runs. Added a PROC PRINT (obs=10) not in the original to surface a listing; simulation logic unmodified."
+}

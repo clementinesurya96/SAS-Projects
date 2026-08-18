@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sgpanel_plots",
+  "source_file": "Practice 5/Practice 5.sas",
+  "source_blob_sha": "1a678eff444d1cc0e83c05f0d3376d2714604618",
+  "source_commit": "f2857949da6b98a2adccde24fb01010990f2af37",
+  "notes": "Task 2 only: two PROC SGPANEL plots (histogram of height by sex, bar chart of blood pressure status by sex) on sashelp.heart. Unmodified from source."
+}

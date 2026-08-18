@@ -1,0 +1,50 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library S40840 uses 1 concatenated paths.
+NOTE: PROC CONTENTS data=SASHELP.HEART
+
+NOTE: PROC CONTENTS completed: 50 observations, 17 variables
+NOTE: PROC PRINT data=SASHELP.HEART
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: DATA S40840.HEART
+
+
+NOTE: Read 50 rows from SASHELP.HEART.
+NOTE: Wrote S40840.HEART (50 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA S40840.HEART1
+
+
+NOTE: Read 50 rows from S40840.HEART.
+NOTE: Wrote S40840.HEART1 (50 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA S40840.HEART1
+
+
+NOTE: Read 50 rows from S40840.HEART1.
+NOTE: Wrote S40840.HEART1 (50 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA S40840.HEART1
+
+
+NOTE: Read 50 rows from S40840.HEART1.
+NOTE: Wrote S40840.HEART1 (50 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=S40840.HEART1
+
+NOTE: DATA S40840.HEART1
+
+
+NOTE: Read 50 rows from S40840.HEART1.
+NOTE: Wrote S40840.HEART1 (50 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

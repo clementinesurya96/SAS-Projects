@@ -1,0 +1,51 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: SASHELP.HEART
+Observations:  50
+Variables:     17
+Label:         Synthetic heart study data
+
+Variables (in creation order):
+
+  #  Variable        Type    Len  Format  Label
+---  --------------  ----  -----  ------  ----------------------------
+  1  STATUS          Char      8          Vital status
+  2  DEATHCAUSE      Char     25          Cause of death
+  3  AGECHDDIAG       Num      8          Age at CHD diagnosis
+  4  SEX             Char      8          
+  5  AGEATSTART       Num      8          Age at study start
+  6  HEIGHT           Num      8          Height (inches)
+  7  WEIGHT           Num      8          Weight (pounds)
+  8  DIASTOLIC        Num      8          Diastolic blood pressure
+  9  SYSTOLIC         Num      8          Systolic blood pressure
+ 10  MRW              Num      8          Metropolitan Relative Weight
+ 11  SMOKING          Num      8          Cigarettes per day
+ 12  AGEATDEATH       Num      8          Age at death
+ 13  CHOLESTEROL      Num      8          Serum cholesterol
+ 14  CHOL_STATUS     Char     10          Cholesterol status
+ 15  BP_STATUS       Char      8          Blood pressure status
+ 16  WEIGHT_STATUS   Char     10          Weight status
+ 17  SMOKING_STATUS  Char     15          Smoking status
+
+-------------------------------------------------------------------------------
+
+
+  Obs  STATUS     SEX  AGEATSTART  SMOKING
+-----  ------  ------  ----------  -------
+    1  Alive   Female          42        0
+    2  Dead    Male            40       25
+    3  Alive   Male            45        0
+    4  Dead    Female          52       15
+    5  Alive   Male            38        5
+    6  Dead    Male            48       30
+    7  Alive   Female          35        0
+    8  Dead    Male            55       20
+    9  Alive   Male            41        0
+   10  Dead    Female          46       10
+
+... 40 more observations (showing 10 of 50)
+
+No observations in dataset.
+
