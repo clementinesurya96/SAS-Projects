@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cars_report",
+  "source_file": "Practice 1/Practice 1.sas",
+  "source_blob_sha": "39fd9321d4ca5d4fb42d0c624cec920eb0f495f7",
+  "source_commit": "f2857949da6b98a2adccde24fb01010990f2af37",
+  "notes": "Unmodified: PROC CONTENTS + PROC PRINT with WHERE/ID subsetting on sashelp.cars; no data or path edits needed."
+}

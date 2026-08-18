@@ -1,0 +1,11 @@
+
+  Obs  Status     Sex  AgeAtStart  AgeAtDeath  Height  Weight
+-----  ------  ------  ----------  ----------  ------  ------
+    1  Alive   Female          42           .    62.5     140
+    2  Alive   Male            38           .    71.5     195
+    3  Alive   Female          35           .      63     130
+    4  Alive   Male            41           .      72     180
+    5  Alive   Female          39           .    64.5     145
+
+... 20 more observations (showing 5 of 25)
+

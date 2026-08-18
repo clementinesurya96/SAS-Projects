@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T14:18:43.065715Z",
+  "_captured_run_id": "r_cde396b37ffd47b6b7487baac431ee5a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 50 observations, 17 variables",
+    "NOTE: PROC PRINT completed: 10 observations printed, 4 variables",
+    "NOTE: Wrote S40840.HEART (50 rows, 18 columns).",
+    "NOTE: Wrote S40840.HEART1 (50 rows, 24 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_fcmp_functions",
+  "source_file": "Practice 4/Practice 4.sas",
+  "source_blob_sha": "20faffcf6f447cfff49119b7ed74341d0f2906a9",
+  "source_commit": "f2857949da6b98a2adccde24fb01010990f2af37",
+  "notes": "Task 2 only: three PROC FCMP user-defined functions (firstletter, namelength, nbrmisses) exercised against sashelp.cars and sashelp.baseball. Author's S40840 libname redirected to WORK via autoexec; script logic unmodified."
+}

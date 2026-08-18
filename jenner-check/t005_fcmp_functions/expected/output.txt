@@ -1,0 +1,18 @@
+
+               The FCMP Procedure
+
+  Output Library: s40840.functions.myfunctions
+  User-defined Function: firstletter
+
+
+               The FCMP Procedure
+
+  Output Library: s40840.functions.myfunctions
+  User-defined Function: namelength
+
+
+               The FCMP Procedure
+
+  Output Library: s40840.functions.myfunctions
+  User-defined Function: nbrmisses
+
